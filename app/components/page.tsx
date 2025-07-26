@@ -1,5 +1,6 @@
 import { SignalBars } from "@/components/signal-bars"
 import { SignalWave } from "@/components/signal-wave"
+import { FilterSeal } from "@/components/filter-seal"
 
 export default function ComponentsPage() {
   return (
@@ -13,6 +14,38 @@ export default function ComponentsPage() {
           applications.
         </p>
       </div>
+
+      {/* Editorial Quality Components */}
+      <section className="mb-16">
+        <h2 className="font-headline text-3xl font-semibold text-authority-navy mb-8">Editorial Quality Components</h2>
+        
+        <div className="bg-data-white border border-grid-gray p-8 shadow-sm mb-8">
+          <h3 className="font-headline text-xl font-semibold mb-4">FILTER Seal</h3>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-6">
+            <div className="text-center">
+              <div className="flex justify-center mb-3">
+                <FilterSeal size="large" signalStrength="HIGH" />
+              </div>
+              <div className="font-mono text-xs text-steel-gray">Large • HIGH Signal</div>
+            </div>
+            <div className="text-center">
+              <div className="flex justify-center mb-3">
+                <FilterSeal size="medium" signalStrength="MED" />
+              </div>
+              <div className="font-mono text-xs text-steel-gray">Medium • MED Signal</div>
+            </div>
+            <div className="text-center">
+              <div className="flex justify-center mb-3">
+                <FilterSeal size="small" signalStrength="LOW" />
+              </div>
+              <div className="font-mono text-xs text-steel-gray">Small • LOW Signal</div>
+            </div>
+          </div>
+          <p className="text-sm text-steel-gray">
+            Quality certification mark indicating content has passed all six FILTER gates. Appears on validated editorial content across all platforms.
+          </p>
+        </div>
+      </section>
 
       {/* Signal Components */}
       <section className="mb-16">

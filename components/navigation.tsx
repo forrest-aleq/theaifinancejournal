@@ -8,6 +8,7 @@ const navigation = [
   { name: "Foundations", href: "/foundations" },
   { name: "Components", href: "/components" },
   { name: "Platforms", href: "/platforms" },
+  { name: "FILTER Seal", href: "/filter-seal" },
   { name: "Standards", href: "/content-standards" },
   { name: "Implementation", href: "/implementation" },
 ]

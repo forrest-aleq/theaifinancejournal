@@ -14,6 +14,7 @@ body {
 
 @layer base {
   :root {
+    /* shadcn/ui base colors */
     --background: 0 0% 100%;
     --foreground: 0 0% 3.9%;
     --card: 0 0% 100%;
@@ -47,6 +48,29 @@ body {
     --sidebar-accent-foreground: 240 5.9% 10%;
     --sidebar-border: 220 13% 91%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* AIFW Brand Color System */
+    /* Primary Brand Colors */
+    --ink-black: #0A0A0A;
+    --signal-red: #C41E3A;
+    --authority-navy: #1A1A2E;
+    
+    /* Editorial System Colors */
+    --newsprint-cream: #FAF8F3;
+    --paper-white: #FFFFFF;
+    --market-amber: #B8860B;
+    
+    /* Data Intelligence Colors */
+    --data-white: #FFFFFF;
+    --data-gray: #F7F9FA;
+    --grid-gray: #E1E5E9;
+    --terminal-black: #0F1419;
+    
+    /* Supporting Colors */
+    --steel-gray: #4A5568;
+    --shadow-gray: #E2E8F0;
+    --noise-gray: #64748B;
+    --signal-green: #059669;
   }
   .dark {
     --background: 0 0% 3.9%;
