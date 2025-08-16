@@ -1,6 +1,6 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Playfair_Display, Source_Serif_4 } from "next/font/google"
+import { Playfair_Display, Source_Serif_4, JetBrains_Mono } from "next/font/google"
 import "./globals.css"
 import { Navigation } from "@/components/navigation"
 
@@ -18,10 +18,18 @@ const sourceSerif4 = Source_Serif_4({
   display: "swap",
 })
 
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-mono",
+  display: "swap",
+})
+
 export const metadata: Metadata = {
-  title: "AI Finance Weekly Design System",
-  description: "Signal Detection Intelligence Platform - Complete Brand Guidelines",
-    generator: 'v0.dev'
+  title: "AI Finance Journal — Reference System",
+  description: "Design tokens, brand, and editorial components for website and app parity.",
+  generator: "v0.dev",
+  metadataBase: new URL("https://www.aifinancejournal.org"),
 }
 
 export default function RootLayout({
@@ -30,18 +38,8 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${playfairDisplay.variable} ${sourceSerif4.variable}`}>
-      <head>
-        <link
-          href="https://fonts.googleapis.com/css2?family=GT+America:wght@300;400;500;600&display=swap"
-          rel="stylesheet"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body className="bg-paper-white text-ink-black font-body">
+    <html lang="en" className={`${playfairDisplay.variable} ${sourceSerif4.variable} ${jetbrainsMono.variable}`}>
+      <body className="font-body">
         <Navigation />
         <main>{children}</main>
       </body>

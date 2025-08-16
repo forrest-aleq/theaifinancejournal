@@ -1,4 +1,3 @@
-import { FilterSeal } from "@/components/filter-seal"
 import { SignalBars } from "@/components/signal-bars"
 import { SignalWave } from "@/components/signal-wave"
 
@@ -44,7 +43,6 @@ export default function SitePage() {
         {/* Lead Story */}
         <div className="border-b border-shadow-gray pb-6 mb-6">
           <div className="flex items-center gap-2 mb-3">
-            <FilterSeal size="small" signalStrength="HIGH" />
             <span className="bg-signal-red text-paper-white px-2 py-1 text-xs font-bold">BREAKING</span>
           </div>
           
@@ -68,7 +66,6 @@ export default function SitePage() {
           {/* Story 1 */}
           <article className="border-b border-shadow-gray pb-4">
             <div className="flex items-center gap-2 mb-2">
-              <FilterSeal size="small" signalStrength="MED" />
               <span className="bg-market-amber text-ink-black px-2 py-1 text-xs font-bold">MONITORING</span>
             </div>
             <h2 className="font-headline text-xl font-semibold text-ink-black mb-2">
@@ -83,7 +80,6 @@ export default function SitePage() {
           {/* Story 2 */}
           <article className="border-b border-shadow-gray pb-4">
             <div className="flex items-center gap-2 mb-2">
-              <FilterSeal size="small" signalStrength="HIGH" />
               <span className="bg-signal-green text-paper-white px-2 py-1 text-xs font-bold">CONFIRMED</span>
             </div>
             <h2 className="font-headline text-xl font-semibold text-ink-black mb-2">
@@ -98,7 +94,6 @@ export default function SitePage() {
           {/* Story 3 */}
           <article className="border-b border-shadow-gray pb-4">
             <div className="flex items-center gap-2 mb-2">
-              <FilterSeal size="small" signalStrength="LOW" />
               <span className="bg-noise-gray text-paper-white px-2 py-1 text-xs font-bold">FILTERED</span>
             </div>
             <h2 className="font-headline text-xl font-semibold text-ink-black mb-2">

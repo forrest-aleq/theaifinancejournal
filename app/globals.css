@@ -345,30 +345,6 @@
   color: var(--steel-gray);
 }
 
-/* Intelligence badges */
-.intel-badge {
-  display: inline-block;
-  background: var(--authority-navy);
-  color: var(--data-white);
-  padding: 0.3rem 0.8rem;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  border-radius: 4px;
-  margin: 0.25rem 0.25rem 0.25rem 0;
-}
-
-.intel-badge.high-signal {
-  background: var(--signal-red);
-}
-
-.intel-badge.monitoring {
-  background: var(--market-amber);
-  color: var(--ink-black);
-}
-
 /* Platform specific styling */
 .linkedin-theme {
   border-left: 4px solid #0077b5;

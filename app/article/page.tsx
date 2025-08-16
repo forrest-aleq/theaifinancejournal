@@ -1,8 +1,6 @@
 "use client"
 
-import { FilterSeal } from "@/components/filter-seal"
 import { SignalBars } from "@/components/signal-bars"
-import { SignalWave } from "@/components/signal-wave"
 import { useState, useEffect } from "react"
 
 export default function ArticlePage() {
@@ -27,7 +25,7 @@ export default function ArticlePage() {
       {/* Reading Progress Bar */}
       <div className="fixed top-0 left-0 w-full h-1 bg-shadow-gray z-50">
         <div 
-          className="h-full bg-signal-red transition-all duration-150"
+          className="h-full bg-authority-navy transition-all duration-150"
           style={{ width: `${readingProgress}%` }}
         />
       </div>
@@ -36,9 +34,7 @@ export default function ArticlePage() {
       <header className={`sticky top-0 bg-paper-white border-b border-shadow-gray z-40 transition-all duration-200 ${isScrolled ? 'shadow-sm' : ''}`}>
         <div className="container-custom py-3">
           <div className="flex items-center justify-between">
-            <a href="/site" className="font-body text-2xl font-bold text-ink-black">
-              A<span className="text-signal-red">i</span>FW
-            </a>
+            <a href="/site" className="font-body text-2xl font-bold text-ink-black">AIFW</a>
             <div className="flex items-center gap-6">
               <button className="font-body text-sm text-steel-gray hover:text-ink-black">Share</button>
               <button className="font-body text-sm text-steel-gray hover:text-ink-black">Save</button>
@@ -56,8 +52,7 @@ export default function ArticlePage() {
         {/* Article Header */}
         <header className="mb-8">
           <div className="flex items-center gap-3 mb-6">
-            <FilterSeal size="medium" signalStrength="HIGH" />
-            <span className="bg-signal-red text-paper-white px-3 py-1 font-mono text-xs font-bold">
+            <span className="bg-authority-navy text-paper-white px-3 py-1 font-mono text-xs font-bold">
               BREAKING • ACTION REQUIRED
             </span>
             <span className="font-mono text-xs text-steel-gray">March 15, 2024 • 8 min read</span>
@@ -86,20 +81,20 @@ export default function ArticlePage() {
           </div>
         </header>
 
-        {/* FILTER Analysis Box */}
-        <div className="bg-shadow-gray border-l-4 border-l-signal-red p-6 mb-8">
-          <div className="font-mono text-sm text-signal-red mb-4 font-bold">🔍 FILTER ANALYSIS • HIGH CONFIDENCE</div>
+        {/* Analysis Box */}
+        <div className="bg-shadow-gray border-l-4 border-l-grid-gray p-6 mb-8">
+          <div className="font-mono text-sm text-authority-navy mb-4 font-bold">🔍 Analysis • High Confidence</div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="text-center">
-              <div className="font-mono text-3xl font-bold text-signal-red mb-2">47%</div>
+              <div className="font-mono text-3xl font-bold text-ink-black mb-2">47%</div>
               <div className="font-body text-sm text-steel-gray">Budget increase Q2 vs Q1</div>
             </div>
             <div className="text-center">
-              <div className="font-mono text-3xl font-bold text-signal-red mb-2">147</div>
+              <div className="font-mono text-3xl font-bold text-ink-black mb-2">147</div>
               <div className="font-body text-sm text-steel-gray">Avg implementation days</div>
             </div>
             <div className="text-center">
-              <div className="font-mono text-3xl font-bold text-signal-red mb-2">34%</div>
+              <div className="font-mono text-3xl font-bold text-ink-black mb-2">34%</div>
               <div className="font-body text-sm text-steel-gray">Report clear ROI metrics</div>
             </div>
           </div>
@@ -208,7 +203,6 @@ export default function ArticlePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <article className="bg-paper-white p-6">
               <div className="flex items-center gap-2 mb-3">
-                <FilterSeal size="small" signalStrength="MED" />
                 <span className="bg-market-amber text-ink-black px-2 py-1 text-xs font-bold">MONITORING</span>
               </div>
               <h3 className="font-headline text-lg font-semibold text-ink-black mb-3">
@@ -221,7 +215,6 @@ export default function ArticlePage() {
 
             <article className="bg-paper-white p-6">
               <div className="flex items-center gap-2 mb-3">
-                <FilterSeal size="small" signalStrength="HIGH" />
                 <span className="bg-signal-green text-paper-white px-2 py-1 text-xs font-bold">CONFIRMED</span>
               </div>
               <h3 className="font-headline text-lg font-semibold text-ink-black mb-3">
@@ -234,7 +227,6 @@ export default function ArticlePage() {
 
             <article className="bg-paper-white p-6">
               <div className="flex items-center gap-2 mb-3">
-                <FilterSeal size="small" signalStrength="HIGH" />
                 <span className="bg-signal-red text-paper-white px-2 py-1 text-xs font-bold">BREAKING</span>
               </div>
               <h3 className="font-headline text-lg font-semibold text-ink-black mb-3">

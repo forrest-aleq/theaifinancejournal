@@ -1,6 +1,5 @@
 import { SignalBars } from "@/components/signal-bars"
 import { SignalWave } from "@/components/signal-wave"
-import { FilterSeal } from "@/components/filter-seal"
 import Link from "next/link"
 
 export default function SocialMediaPage() {
@@ -323,7 +322,7 @@ export default function SocialMediaPage() {
           </div>
 
           <div className="p-6">
-            <div className="mb-4 flex items-center justify-between">
+            <div className="mb-4 flex items-center justify-start">
               <div className="flex items-center gap-4">
                 <span className="inline-block bg-signal-red text-paper-white px-3 py-1 font-mono text-xs font-semibold uppercase">
                   PASSES LITMUS TEST
@@ -332,7 +331,6 @@ export default function SocialMediaPage() {
                   <SignalBars strength={5} />
                 </div>
               </div>
-              <FilterSeal size="medium" signalStrength="HIGH" />
             </div>
 
             <p className="text-lg font-medium mb-4 leading-relaxed">
@@ -402,7 +400,7 @@ export default function SocialMediaPage() {
           </div>
 
           <div className="p-6">
-            <div className="mb-4 flex items-center justify-between">
+            <div className="mb-4 flex items-center justify-start">
               <div className="flex items-center gap-4">
                 <span className="inline-block bg-authority-navy text-paper-white px-3 py-1 font-mono text-xs font-semibold uppercase">
                   DATA INTELLIGENCE
@@ -411,7 +409,6 @@ export default function SocialMediaPage() {
                   <SignalBars strength={3} />
                 </div>
               </div>
-              <FilterSeal size="medium" signalStrength="MED" />
             </div>
 
             <p className="text-lg font-medium mb-4 leading-relaxed">

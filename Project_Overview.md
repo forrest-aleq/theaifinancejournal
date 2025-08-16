@@ -23,18 +23,6 @@ We're not just building a newsletter—we're creating a complete media platform:
 5. **Mobile App** (Convenience): On-the-go intelligence for busy finance leaders
 6. **Social Media** (Distribution): Cross-platform content adapted for each channel
 
-## The FILTER Framework
-
-Our editorial backbone—a 6-gate litmus test for every piece of content:
-
-| **F.I.L.T.E.R** | **Gate** | **Question** | **Pass Criteria** |
-|-----------------|----------|--------------|-------------------|
-| **F** | **Financial Impact** | Does this change cost structure, revenue timing, cash forecasting, compliance, or close velocity? | Quantifiable P&L impact within 12 months |
-| **I** | **Implementation Timeline** | Can finance teams act on this within current planning cycles? | Actionable within 90-180 days |
-| **L** | **Litmus Test** | Does this pass our practitioner credibility check? | Validated by working finance professionals |
-| **T** | **Team Readiness** | Do finance teams have capacity and capability for this change? | Realistic given current resources |
-| **E** | **Execution Risk** | What could prevent successful implementation? | Manageable risk profile |
-| **R** | **ROI Confidence** | Can we measure and defend the return on investment? | Clear success metrics available |
 
 ## Brand Architecture
 
@@ -50,12 +38,6 @@ Our editorial backbone—a 6-gate litmus test for every piece of content:
 - **Data Colors**: Terminal Black, Grid Gray, Data White
 - **Typography**: Playfair Display (authority) + GT America (clarity) + JetBrains Mono (precision)
 
-### Signature Assets
-1. **FILTER Seal**: Hexagonal stamp showing content passed our framework
-2. **Signal Strength Glyph**: Visual hierarchy for content confidence
-3. **Opening Pulse™**: Audio-visual signature for podcast/video
-4. **Playbook Strip**: Step-by-step implementation guides
-5. **Radar30**: 30-day forward intelligence tracking
 
 ## Why Comics?
 
@@ -117,20 +99,11 @@ All content formats reinforce the same core messages:
 - Long subscription retention rates
 
 ### Content Validation
-- FILTER framework adoption by subscribers
-- Implementation success stories
-- Industry recognition and citations
-- Speaking opportunities and partnerships
-
-### Business Model
-- Premium subscription tiers
-- Enterprise consulting services
-- Conference and events
-- Licensing FILTER framework to other platforms
+- Must create a stylebook based on the AP stylebook
 
 ## The Endgame
 
-We're building the **Perplexity for finance leaders**—the default intelligence source that busy CFOs and finance VPs trust to cut through AI noise and identify what actually matters for their teams.
+We're building the **New York Times for finance leaders**—the default intelligence source that busy CFOs and finance VPs trust to cut through AI noise and identify what actually matters for their teams.
 
 By combining rigorous editorial filtering, visual brand authority, and multiple content formats (including comics), we're creating a media brand that owns the "AI for Finance" category while remaining genuinely useful to working professionals.
 

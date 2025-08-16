@@ -10,8 +10,8 @@ export default function FoundationsPage() {
         <h1 className="text-display mb-4">Brand Foundations</h1>
         <SignalWave className="w-64 mb-6" />
         <p className="text-xl text-steel-gray max-w-3xl">
-          The core elements that define AI Finance Weekly's visual identity and brand authority. Every element designed
-          to reinforce our mission of signal detection intelligence.
+          The core elements that define AI Finance Journal's visual identity and brand authority. Every element is
+          designed to reinforce our mission of signal detection intelligence.
         </p>
       </div>
 
@@ -350,7 +350,7 @@ export default function FoundationsPage() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="bg-newsprint-cream border border-shadow-gray p-8 text-center">
             <div className="font-display text-5xl font-extrabold text-ink-black mb-4">
-              A<span className="text-signal-red">i</span>FW
+              AIFJ
             </div>
             <div className="text-sm text-steel-gray">
               <strong>Editorial Serif Monogram</strong>
@@ -361,7 +361,7 @@ export default function FoundationsPage() {
 
           <div className="bg-newsprint-cream border border-shadow-gray p-8 text-center">
             <div className="font-body text-5xl font-bold text-ink-black mb-4">
-              A<span className="text-signal-red">i</span>FW
+              AIFJ
             </div>
             <div className="text-sm text-steel-gray">
               <strong>Digital Sans Monogram</strong>
@@ -373,9 +373,8 @@ export default function FoundationsPage() {
           <div className="bg-newsprint-cream border border-shadow-gray p-8 text-center">
             <div className="bg-terminal-black text-paper-white p-4 inline-block mb-4">
               <div className="font-body text-3xl font-bold">
-                A<span className="text-signal-red">i</span>FW
+                AIFJ
               </div>
-              <div className="h-0.5 bg-signal-red w-4/5 mt-2"></div>
             </div>
             <div className="text-sm text-steel-gray">
               <strong>Terminal Block Monogram</strong>
